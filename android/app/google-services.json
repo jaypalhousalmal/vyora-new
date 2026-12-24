@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730499644699",
+    "project_id": "vyora-fresh",
+    "storage_bucket": "vyora-fresh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730499644699:android:3e34159b4934e55317a7be",
+        "android_client_info": {
+          "package_name": "com.vyora.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsztrkJo3v79n1z3vrcNYCoKCTJgX8xNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
